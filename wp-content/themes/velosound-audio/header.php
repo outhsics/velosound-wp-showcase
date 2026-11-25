@@ -1,0 +1,60 @@
+<?php
+/**
+ * Header template for VeloSound Acoustics Commerce
+ */
+?><!DOCTYPE html>
+<html <?php language_attributes(); ?> data-lang="zh">
+<head>
+  <meta charset="<?php bloginfo('charset'); ?>">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VeloSound Acoustics 声澜声学 — 专注桌面 Hi-Fi 监听音箱、旗舰主动降噪耳机、DAC 解码耳放与专业录音麦克风的消费电子出海电商官网（WordPress 独立建站案例）。">
+  <?php wp_head(); ?>
+</head>
+<body <?php body_class(); ?>>
+<?php wp_body_open(); ?>
+<div class="top-promo" data-zh="全站满 $99 全球免邮 · 新客结算输入优惠码 WELCOME10 立享 9 折 · 2 年官方声学质保" data-en="Free Global Express Shipping over $99 · Use code WELCOME10 for 10% Off · 2-Year Warranty">
+  全站满 $99 全球免邮 · 新客结算输入优惠码 <strong>WELCOME10</strong> 立享 9 折 · 2 年官方声学质保
+</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="<?php echo esc_url(home_url('/')); ?>" class="brand-logo" aria-label="VeloSound Acoustics Home">
+      <span class="brand-mark">VS</span>
+      <span>VELOSOUND <span class="brand-sub">ACOUSTICS</span></span>
+    </a>
+
+    <nav class="main-nav" id="vs-main-nav" aria-label="Main Navigation">
+      <a href="<?php echo esc_url(home_url('/')); ?>" class="<?php echo is_front_page() ? 'active' : ''; ?>" data-zh="首页" data-en="Home">首页</a>
+      <a href="<?php echo esc_url(home_url('/products/')); ?>" class="<?php echo (is_post_type_archive('audio_product') || is_singular('audio_product')) ? 'active' : ''; ?>" data-zh="全部产品" data-en="Shop">全部产品</a>
+      <a href="<?php echo esc_url(home_url('/support/')); ?>" class="<?php echo is_page('support') ? 'active' : ''; ?>" data-zh="驱动与固件支持" data-en="Support">驱动与固件支持</a>
+      <a href="<?php echo esc_url(home_url('/contact/')); ?>" class="<?php echo is_page('contact') ? 'active' : ''; ?>" data-zh="渠道合作与询盘" data-en="Contact">渠道合作与询盘</a>
+      <a href="<?php echo esc_url(home_url('/case-study/')); ?>" class="<?php echo is_page('case-study') ? 'active' : ''; ?>" style="color:#d4a359;font-weight:700;" data-zh="WP 后台与建站复盘" data-en="WP Case Study">WP 后台与建站复盘</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="lang-toggle" id="vs-lang-toggle">中文 / EN</button>
+      <button type="button" class="cart-btn" id="vs-cart-open" aria-label="Shopping Cart">
+        <span data-zh="购物袋" data-en="Cart">购物袋</span>
+        <span class="cart-badge" id="vs-cart-count">0</span>
+      </button>
+      <button type="button" class="mobile-menu-btn" id="vs-mobile-menu" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<div class="cart-backdrop" id="vs-cart-backdrop"></div>
+<aside class="cart-drawer" id="vs-cart-drawer" aria-label="Cart Drawer">
+  <div class="cart-head">
+    <strong style="font-size:1.05rem;" data-zh="购物袋 (WordPress 电商演示)" data-en="Shopping Cart (WP Store Demo)">购物袋 (WordPress 电商演示)</strong>
+    <button type="button" id="vs-cart-close" style="background:none;border:none;color:#9c9ca8;font-size:1.2rem;cursor:pointer;">✕</button>
+  </div>
+  <div class="cart-items" id="vs-cart-items"></div>
+  <div class="cart-foot">
+    <div style="display:flex;justify-content:space-between;font-weight:800;font-size:1.05rem;">
+      <span data-zh="合计金额" data-en="Subtotal">合计金额</span>
+      <span id="vs-cart-total">$0</span>
+    </div>
+    <button type="button" class="btn btn-primary" id="vs-checkout-btn" data-zh="立即结算（演示）" data-en="Demo Checkout">立即结算（演示）</button>
+    <div class="form-feedback" id="vs-checkout-msg" style="margin-top:0;"></div>
+  </div>
+</aside>
+<main>
