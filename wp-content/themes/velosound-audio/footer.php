@@ -38,7 +38,12 @@
         <h4 data-zh="源码与作品集" data-en="Portfolio & Repo">源码与作品集</h4>
         <ul>
           <li><a href="https://github.com/outhsics/velosound-wp-showcase" target="_blank" rel="noreferrer">GitHub 完整源码</a></li>
-          <li><a href="https://terre-admin-identity.outhsics.workers.dev/apps" target="_blank" rel="noreferrer">Terre 作品工作台</a></li>
+          <li>
+            <a class="terre-workbench-link" href="https://terre-admin-identity.outhsics.workers.dev/apps" target="_blank" rel="noreferrer">
+              <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/terre-mark-inverse.svg'); ?>" alt="" aria-hidden="true">
+              <span>Terre 作品工作台</span>
+            </a>
+          </li>
           <li><a href="https://voltpeak-gtm-studio.outhsics.workers.dev/" target="_blank" rel="noreferrer">VoltPeak Shopify 案例</a></li>
         </ul>
       </div>

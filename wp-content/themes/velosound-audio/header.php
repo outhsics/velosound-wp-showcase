@@ -8,6 +8,7 @@
   <meta charset="<?php bloginfo('charset'); ?>">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="VeloSound Acoustics 声澜声学 — 专注桌面 Hi-Fi 监听音箱、旗舰主动降噪耳机、DAC 解码耳放与专业录音麦克风的消费电子出海电商官网（WordPress 独立建站案例）。">
+  <link rel="icon" type="image/svg+xml" href="<?php echo esc_url(get_template_directory_uri() . '/assets/images/terre-mark.svg'); ?>">
   <?php wp_head(); ?>
 </head>
 <body <?php body_class(); ?>>

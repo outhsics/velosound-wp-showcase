@@ -63,6 +63,8 @@ img { max-width: 100%; height: auto; display: block; }
   display: grid; place-items: center; font-size: 0.85rem; color: #fff; font-weight: 900;
 }
 .brand-sub { font-size: 0.68rem; font-weight: 700; color: var(--brand); letter-spacing: 0.14em; text-transform: uppercase; margin-left: 3px; }
+.terre-workbench-link { display: inline-flex; align-items: center; gap: 8px; }
+.terre-workbench-link img { width: 24px; height: 24px; flex: 0 0 auto; }
 .main-nav { display: flex; align-items: center; gap: 26px; }
 .main-nav a { font-size: 0.92rem; font-weight: 500; color: var(--text-muted); transition: color 0.18s; }
 .main-nav a:hover, .main-nav a.active { color: var(--text); font-weight: 600; }
