@@ -29,6 +29,12 @@
       <a href="<?php echo esc_url(home_url('/support/')); ?>" class="<?php echo is_page('support') ? 'active' : ''; ?>" data-zh="驱动与固件支持" data-en="Support">驱动与固件支持</a>
       <a href="<?php echo esc_url(home_url('/contact/')); ?>" class="<?php echo is_page('contact') ? 'active' : ''; ?>" data-zh="渠道合作与询盘" data-en="Contact">渠道合作与询盘</a>
       <a href="<?php echo esc_url(home_url('/case-study/')); ?>" class="<?php echo is_page('case-study') ? 'active' : ''; ?>" style="color:#d4a359;font-weight:700;" data-zh="WP 后台与建站复盘" data-en="WP Case Study">WP 后台与建站复盘</a>
+      <a class="github-repo-link" href="https://github.com/outhsics/velosound-wp-showcase" target="_blank" rel="noopener noreferrer" aria-label="VeloSound GitHub repository (opens in a new tab)" title="VeloSound GitHub repository">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <path fill="currentColor" d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2.23c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.57-.29-5.27-1.29-5.27-5.68 0-1.26.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18A10.9 10.9 0 0 1 12 6.15c.98 0 1.95.13 2.87.39 2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.82 1.18 3.08 0 4.4-2.71 5.38-5.29 5.67.42.36.79 1.06.79 2.14v3.26c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .7Z"/>
+        </svg>
+        <span class="github-repo-label" data-zh="GitHub 源码" data-en="GitHub Source">GitHub 源码</span>
+      </a>
     </nav>
 
     <div class="header-actions">
