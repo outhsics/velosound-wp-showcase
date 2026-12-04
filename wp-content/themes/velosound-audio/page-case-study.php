@@ -15,8 +15,8 @@ $shot_base = get_template_directory_uri() . '/assets/admin-shots/';
       <div>
         <span class="eyebrow" data-zh="面试官专属说明 · WORDPRESS 7.1 + WOOCOMMERCE 电商独立站案例" data-en="FOR INTERVIEWERS · REAL WORDPRESS 7.1 + WOOCOMMERCE CASE STUDY">面试官专属说明 · WORDPRESS 7.1 + WOOCOMMERCE 电商独立站案例</span>
         <h1 style="margin:0 0 8px;font-size:2rem;" data-zh="VeloSound 声学消费电子电商官网 — 建站架构与本人职责" data-en="VeloSound Audio Storefront — Architecture & Responsibilities">VeloSound 声学消费电子电商官网 — 建站架构与本人职责</h1>
-        <p data-zh="本项目由 Terre（9 年研发与独立站工程经验）独立完成从栏目架构规划、WordPress + WooCommerce 搭建、自定义主题开发、页面视觉制作、站内 SEO 优化到线上部署的全流程。" data-en="Built end-to-end by Terre (9 yrs experience): IA planning, WordPress 7.1 + WooCommerce + Elementor + Yoast SEO + CF7 setup, custom storefront theme, SEO, and edge deployment.">
-          本项目由 Terre（9 年研发与独立站工程经验）独立完成从栏目架构规划、WordPress + WooCommerce 搭建、自定义主题开发、页面视觉制作、站内 SEO 优化到线上部署的全流程。
+        <p data-zh="本项目由 ourship（9 年研发与独立站工程经验）独立完成从栏目架构规划、WordPress + WooCommerce 搭建、自定义主题开发、页面视觉制作、站内 SEO 优化到线上部署的全流程。" data-en="Built end-to-end by ourship (9 yrs experience): IA planning, WordPress 7.1 + WooCommerce + Elementor + Yoast SEO + CF7 setup, custom storefront theme, SEO, and edge deployment.">
+          本项目由 ourship（9 年研发与独立站工程经验）独立完成从栏目架构规划、WordPress + WooCommerce 搭建、自定义主题开发、页面视觉制作、站内 SEO 优化到线上部署的全流程。
         </p>
       </div>
     </div>

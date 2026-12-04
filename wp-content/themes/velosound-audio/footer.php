@@ -12,8 +12,8 @@
           <span class="brand-mark">VS</span>
           <span>VELOSOUND <span class="brand-sub">ACOUSTICS</span></span>
         </div>
-        <p data-zh="专注桌面 Hi-Fi 监听音箱、旗舰降噪耳机、DAC 解码耳放与专业录音麦克风的消费电子出海品牌电商官网。本项目由 Terre 基于 WordPress 7.1 + 自定义产品库 CPT + Elementor + Yoast SEO + Contact Form 7 独立搭建。" data-en="Hi-Fi audio & consumer electronics storefront built by Terre on WordPress 7.1 with custom product catalog CPT, Elementor, Yoast SEO, and Contact Form 7.">
-          专注桌面 Hi-Fi 监听音箱、旗舰降噪耳机、DAC 解码耳放与专业录音麦克风的消费电子出海品牌电商官网。本项目由 Terre 基于 WordPress 7.1 + 自定义产品库 CPT + Elementor + Yoast SEO + Contact Form 7 独立搭建。
+        <p data-zh="专注桌面 Hi-Fi 监听音箱、旗舰降噪耳机、DAC 解码耳放与专业录音麦克风的消费电子出海品牌电商官网。本项目由 ourship 基于 WordPress 7.1 + 自定义产品库 CPT + Elementor + Yoast SEO + Contact Form 7 独立搭建。" data-en="Hi-Fi audio & consumer electronics storefront built by ourship on WordPress 7.1 with custom product catalog CPT, Elementor, Yoast SEO, and Contact Form 7.">
+          专注桌面 Hi-Fi 监听音箱、旗舰降噪耳机、DAC 解码耳放与专业录音麦克风的消费电子出海品牌电商官网。本项目由 ourship 基于 WordPress 7.1 + 自定义产品库 CPT + Elementor + Yoast SEO + Contact Form 7 独立搭建。
         </p>
       </div>
       <div class="footer-col">
@@ -39,9 +39,9 @@
         <ul>
           <li><a href="https://github.com/outhsics/velosound-wp-showcase" target="_blank" rel="noreferrer">GitHub 完整源码</a></li>
           <li>
-            <a class="terre-workbench-link" href="https://terre-admin-identity.outhsics.workers.dev/apps" target="_blank" rel="noreferrer">
+            <a class="terre-workbench-link" href="https://workbench.ourship.win/apps" target="_blank" rel="noreferrer">
               <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/terre-mark-inverse.svg'); ?>" alt="" aria-hidden="true">
-              <span>Terre 作品工作台</span>
+              <span>ourship 作品工作台</span>
             </a>
           </li>
           <li><a href="https://voltpeak-gtm-studio.outhsics.workers.dev/" target="_blank" rel="noreferrer">VoltPeak Shopify 案例</a></li>
@@ -49,7 +49,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span data-zh="© 2026 VeloSound Acoustics · WordPress 消费电子电商建站作品（作者：Terre · 9 年全栈与独立站工程经验）" data-en="© 2026 VeloSound Acoustics · WordPress E-Commerce Showcase by Terre (9 yrs Full-Stack Experience)">© 2026 VeloSound Acoustics · WordPress 消费电子电商建站作品（作者：Terre · 9 年全栈与独立站工程经验）</span>
+      <span data-zh="© 2026 VeloSound Acoustics · WordPress 消费电子电商建站作品（作者：ourship · 9 年全栈与独立站工程经验）" data-en="© 2026 VeloSound Acoustics · WordPress E-Commerce Showcase by ourship (9 yrs Full-Stack Experience)">© 2026 VeloSound Acoustics · WordPress 消费电子电商建站作品（作者：ourship · 9 年全栈与独立站工程经验）</span>
       <span>Powered by WordPress 7.1 · Elementor · Yoast SEO · CF7</span>
     </div>
   </div>
